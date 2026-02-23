@@ -1,0 +1,15 @@
+# Xử lý ảnh & Camera
+opencv-python-headless==4.9.0.80  # Dùng bản headless cho server/docker để nhẹ hơn
+ultralytics==8.1.0                # YOLOv8/v11
+pillow
+
+# Xử lý IDS & AI
+numpy
+pandas
+scikit-learn
+tensorflow==2.15.0                # Dùng TensorFlow 2.15 để tương thích với các mô hình đã huấn luyện
+joblib                            # Để load scaler.pkl
+
+# Tiện ích khác
+pyyaml
+requests
